@@ -14,7 +14,8 @@ export default {
         iconClass: String,
         summary: String,
         customHtml: String,
-        links: Array
+        links: Array,
+        backlink: Object
     },
     data() {
         return {
@@ -58,6 +59,13 @@ export default {
                 project_subtitle: this.subtitle || ''
             });
             navigate();
+        },
+        onBacklinkClick() {
+            trackEvent('portfolio_open_project_link', {
+                project_title: this.title || 'unknown',
+                link_name: 'card_backlink',
+                link_domain: new URL(this.backlink.url).hostname
+            });
         }
     }
 }
@@ -85,6 +93,7 @@ import data from './Data.vue'
             </div>
             <!-- <img class="main-image" v-if="images" :src="'media/' + images[0]"/> -->
             <p v-if="shortDescription" class="shortDescription">{{ shortDescription }}</p>
+            <a v-if="backlink" class="backlink" :href="backlink.url" target="_blank" rel="noopener" @click.stop="onBacklinkClick">{{ backlink.label }} ↗</a>
             <!-- {{ summary }} -->
         </div>
     </router-link>
@@ -170,6 +179,18 @@ import data from './Data.vue'
     font-size: 13pt;
     font-weight: 500;
     margin: 10px 0 0;
+}
+
+.card a.backlink {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 12pt;
+    font-weight: 600;
+    color: rgb(0, 151, 189);
+}
+
+.card a.backlink:hover {
+    text-decoration: underline;
 }
 
 a {

@@ -124,6 +124,7 @@ export default {
     {
       title: "RentFriends",
       icon: "rentfriends/logo.png",
+      backlink: { url: "https://rentfriends.app", label: "rentfriends.app" },
       iconClass: "app",
       shortDescription: "A mobile and web app for finding flatmates, rooms and flats for rent across Poland.",
       longDescription: `<a href="https://rentfriends.app" target="_blank" rel="noopener"><b>RentFriends</b></a> is a startup I co-founded with Aleksandra Kaziniec, where I work as <b>Co-Founder & CTO</b>. It helps people find a flatmate, a room or a flat that really fits them – matching people by lifestyle, budget and everyday habits – and helps landlords find tenants who fit an existing household.

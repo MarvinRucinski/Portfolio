@@ -21,3 +21,12 @@ a,
 }
 
 
+
+.site-footer {
+  max-width: 1350px;
+  margin: 0 auto;
+  padding: 24px 32px 40px;
+  font-size: 11pt;
+  color: var(--color-text);
+  opacity: 0.8;
+}
