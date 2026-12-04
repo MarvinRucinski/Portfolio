@@ -204,7 +204,7 @@ With the Duty App, cleaning together is much simpler:
         }
       },
       shortDescription: "A web app that helps students quickly create, share, and solve interactive quizzes before exams.",
-      longDescription: `Testownik is an educational platform developed with the <b>Solvro</b> scientific association, where I currently work as a <b>Project Manager</b>, to make exam preparation faster, clearer, and less stressful for students.
+      longDescription: `Testownik is an educational platform developed with the <b>Solvro</b> scientific association, where I worked as a <b>Project Manager</b>, to make exam preparation faster, clearer, and less stressful for students.
 
 The app allows users to turn revision materials into interactive quizzes, including support for image-based questions. Each test can be shared instantly with a direct link, so classmates and entire course groups can practice together.
 
@@ -230,11 +230,11 @@ From both a product and technical perspective, the project focuses on usability,
         title: "Soundproof Booths",
         icon: "automatyk/logo.jpg",
         shortDescription: "Digitalization of soundproof booths designed to provide a quiet space in noisy environments.",
-        longDescription: `As members of the SNS Automatyk scientific association, our task is to digitalize the soundproof booths located across the Wrocław University of Science and Technology campus. The goal of this project is to integrate the booths with a digital system that allows users to check their occupancy status in real time.  
+        longDescription: `As members of the SNS Automatyk scientific association, we digitalized the soundproof booths located across the Wrocław University of Science and Technology campus. The booths are now integrated with a digital system that lets users check their occupancy status in real time.  
 
-This functionality will be available directly within the <b>toPWR</b> mobile application, developed by the <b>Solvro</b> scientific association, with whom we are collaborating on this project. Our team is responsible for implementing the hardware and software components that detect and transmit the booth status, ensuring seamless communication between the physical devices and the application.  
+This functionality is available directly in the <b>toPWR</b> mobile application, developed by the <b>Solvro</b> scientific association, with whom we collaborated on this project. Our team was responsible for implementing the hardware and software components that detect and transmit the booth status, ensuring seamless communication between the physical devices and the application.  
 
-By combining automation, IoT, and software integration, this initiative aims to enhance the comfort and efficiency of students using the campus facilities.`,
+By combining automation, IoT, and software integration, the project makes it easier for students to find a quiet place to study on campus.`,
         // images: ['budka-wyciszajaca/img1.jpeg', 'budka-wyciszajaca/img2.jpeg'],
         technologies: ['ESP8266'],
       },
